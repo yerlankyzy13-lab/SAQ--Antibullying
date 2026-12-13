@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F6FC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SAQ 🛡️"
+            android:textColor="#6C4AB6"
+            android:textSize="30sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvWelcome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Қош келдіңіз!"
+            android:textColor="#302344"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"/>
+
+        <TextView
+            android:id="@+id/tvHomeDescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Бүгін сізге қалай көмектесе аламыз?"
+            android:textColor="#777080"
+            android:textSize="15sp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"/>
+
+        <Button
+            android:id="@+id/btnReport"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="📝  Шағым жіберу"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#6C4AB6"/>
+
+        <Button
+            android:id="@+id/btnAI"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="🤖  AI көмекшісі"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#6C4AB6"/>
+
+        <Button
+            android:id="@+id/btnSafeType"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="🛡️  SafeType"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#6C4AB6"/>
+
+        <Button
+            android:id="@+id/btnAcademy"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="📚  Қауіпсіздік академиясы"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#6C4AB6"/>
+
+        <Button
+            android:id="@+id/btnMood"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="💜  Көңіл күйім"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#6C4AB6"/>
+
+    </LinearLayout>
+</ScrollView>

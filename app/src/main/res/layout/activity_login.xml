@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F8F6FC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="28dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SAQ 🛡️"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:textColor="#6C4AB6"
+            android:layout_marginTop="35dp"/>
+
+        <TextView
+            android:id="@+id/tvLoginTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Қош келдіңіз!"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:textColor="#302344"
+            android:layout_marginTop="35dp"/>
+
+        <TextView
+            android:id="@+id/tvLoginDescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Аккаунтыңызға кіріңіз"
+            android:textSize="15sp"
+            android:textColor="#777080"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="28dp"/>
+
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:hint="Электрондық пошта"
+            android:textColor="#302344"
+            android:textColorHint="#777080"
+            android:inputType="textEmailAddress"
+            android:padding="16dp"
+            android:backgroundTint="#6C4AB6"/>
+
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:hint="Құпиясөз"
+            android:textColor="#302344"
+            android:textColorHint="#777080"
+            android:inputType="textPassword"
+            android:padding="16dp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#6C4AB6"/>
+
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="Кіру"
+            android:textSize="17sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#6C4AB6"
+            android:layout_marginTop="28dp"/>
+
+        <TextView
+            android:id="@+id/tvRegister"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Аккаунтыңыз жоқ па? Тіркелу"
+            android:textSize="15sp"
+            android:textColor="#6C4AB6"
+            android:padding="18dp"
+            android:layout_marginTop="12dp"/>
+
+    </LinearLayout>
+</ScrollView>

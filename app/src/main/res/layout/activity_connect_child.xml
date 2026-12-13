@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#F8F6FC">
+
+    <TextView
+        android:id="@+id/tvConnectTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Баланы байланыстыру"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#6C4AB6"/>
+
+    <TextView
+        android:id="@+id/tvConnectDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Балаңыздың аккаунтын байланыстыру үшін мәліметтерді енгізіңіз."
+        android:textSize="15sp"
+        android:textColor="#777080"
+        android:layout_marginTop="10dp"/>
+
+    <EditText
+        android:id="@+id/etChildName"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:hint="Баланың аты-жөні"
+        android:textColor="#302344"
+        android:textColorHint="#777080"
+        android:padding="14dp"
+        android:backgroundTint="#6C4AB6"
+        android:layout_marginTop="25dp"/>
+
+    <EditText
+        android:id="@+id/etConnectCode"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:hint="Байланыстыру коды"
+        android:textColor="#302344"
+        android:textColorHint="#777080"
+        android:padding="14dp"
+        android:backgroundTint="#6C4AB6"
+        android:layout_marginTop="15dp"/>
+
+    <Button
+        android:id="@+id/btnConnect"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:text="Байланыстыру"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#6C4AB6"
+        android:layout_marginTop="22dp"/>
+
+</LinearLayout>

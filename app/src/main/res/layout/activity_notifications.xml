@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F6FC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:id="@+id/tvNotificationsTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Хабарландырулар 🔔"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#6C4AB6"
+            android:layout_marginBottom="22dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🛡️  Қауіпсіздік туралы ескерту\nЖеке ақпаратыңызды қорғауды ұмытпаңыз."
+            android:textSize="16sp"
+            android:textColor="#302344"
+            android:padding="18dp"
+            android:background="#EAE2FA"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📚  Жаңа оқу материалы\nҚауіпсіздік академиясындағы сабақтармен танысыңыз."
+            android:textSize="16sp"
+            android:textColor="#302344"
+            android:padding="18dp"
+            android:background="#EAE2FA"
+            android:layout_marginTop="14dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💜  Қолдау әрқашан бар\nҚажет кезде көмек сұрай аласыз."
+            android:textSize="16sp"
+            android:textColor="#302344"
+            android:padding="18dp"
+            android:background="#EAE2FA"
+            android:layout_marginTop="14dp"/>
+
+    </LinearLayout>
+</ScrollView>

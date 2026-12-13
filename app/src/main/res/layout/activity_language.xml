@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="28dp"
+    android:background="#F8F6FC">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Choose your language"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#302344"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Тілді таңдаңыз"
+        android:textSize="16sp"
+        android:textColor="#777080"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btnKazakh"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:text="Қазақша"
+        android:textSize="17sp"
+        android:backgroundTint="#6C4AB6"/>
+
+    <Button
+        android:id="@+id/btnRussian"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:text="Русский"
+        android:textSize="17sp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#6C4AB6"/>
+
+    <Button
+        android:id="@+id/btnEnglish"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:text="English"
+        android:textSize="17sp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#6C4AB6"/>
+
+</LinearLayout>

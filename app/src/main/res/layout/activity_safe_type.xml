@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#F8F6FC">
+
+    <TextView
+        android:id="@+id/tvSafeTypeTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SafeType ⌨️"
+        android:textSize="27sp"
+        android:textStyle="bold"
+        android:textColor="#6C4AB6"/>
+
+    <TextView
+        android:id="@+id/tvSafeTypeDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Хабарламаны жібермес бұрын тексеріңіз."
+        android:textSize="15sp"
+        android:textColor="#777080"
+        android:layout_marginTop="10dp"/>
+
+    <EditText
+        android:id="@+id/etSafeText"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:hint="Хабарламаңызды жазыңыз..."
+        android:textColor="#302344"
+        android:textColorHint="#777080"
+        android:gravity="top"
+        android:padding="14dp"
+        android:inputType="textMultiLine"
+        android:backgroundTint="#6C4AB6"
+        android:layout_marginTop="25dp"/>
+
+    <Button
+        android:id="@+id/btnCheck"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:text="Мәтінді тексеру"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#6C4AB6"
+        android:layout_marginTop="18dp"/>
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Тексеру нәтижесі осында көрсетіледі."
+        android:textSize="17sp"
+        android:textColor="#302344"
+        android:padding="18dp"
+        android:layout_marginTop="18dp"/>
+
+</LinearLayout>

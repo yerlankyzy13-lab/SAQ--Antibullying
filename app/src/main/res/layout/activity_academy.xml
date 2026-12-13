@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F6FC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:id="@+id/tvAcademyTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Қауіпсіздік академиясы 📚"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#6C4AB6"
+            android:layout_marginBottom="22dp"/>
+
+        <Button
+            android:id="@+id/lesson1"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="1. Жеке деректерді қорғау"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#6C4AB6"/>
+
+        <Button
+            android:id="@+id/lesson2"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="2. Кибербуллингтен қорғану"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#6C4AB6"/>
+
+        <Button
+            android:id="@+id/lesson3"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="3. Күдікті сілтемелерді анықтау"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#6C4AB6"/>
+
+        <Button
+            android:id="@+id/lesson4"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="4. Сенімді қолдау табу"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#6C4AB6"/>
+
+    </LinearLayout>
+</ScrollView>

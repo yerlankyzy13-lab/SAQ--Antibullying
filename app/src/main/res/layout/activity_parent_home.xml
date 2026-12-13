@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F6FC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SAQ 🛡️"
+            android:textColor="#6C4AB6"
+            android:textSize="30sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvParentTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ата-ана панелі"
+            android:textColor="#302344"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="25dp"/>
+
+        <Button
+            android:id="@+id/btnConnectChild"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="👨‍👩‍👧  Баланы байланыстыру"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#6C4AB6"/>
+
+        <Button
+            android:id="@+id/btnSafety"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="🛡️  Қауіпсіздік ұсыныстары"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#6C4AB6"/>
+
+        <Button
+            android:id="@+id/btnAcademy"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="📚  Қауіпсіздік академиясы"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#6C4AB6"/>
+
+        <Button
+            android:id="@+id/btnNotifications"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="🔔  Хабарландырулар"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#6C4AB6"/>
+
+        <Button
+            android:id="@+id/btnAI"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="🤖  Қолдау көмекшісі"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#6C4AB6"/>
+
+    </LinearLayout>
+</ScrollView>
